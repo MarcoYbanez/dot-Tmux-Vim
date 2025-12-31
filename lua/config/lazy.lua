@@ -42,7 +42,7 @@ require("lazy").setup({
         "gzip",
         -- "matchit",
         -- "matchparen",
-        -- "netrwPlugin",
+        -- explicitly disable netrw (both core & plugin) to avoid second sidebar
         "tarPlugin",
         "tohtml",
         "tutor",
